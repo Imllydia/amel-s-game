@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom's Birthday Run ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">A LITTLE MAGICAL ADVENTURE</p>
+        <h1>Bloom's Birthday Run <span>✦</span></h1>
+      </div>
+      <div class="header-actions"><button class="music-button" id="music-button" type="button" aria-pressed="false">♫ MUSIC OFF</button><div class="score-box">STARS <strong id="score">0</strong></div></div>
+    </header>
+
+    <section class="game-frame" aria-label="Birthday runner game">
+      <canvas id="game" width="960" height="540" aria-label="Bloom running game"></canvas>
+      <div class="overlay" id="start-screen">
+        <div class="panel">
+          <p class="eyebrow">A SPECIAL MISSION</p>
+          <h2>Ready, fairy?</h2>
+          <p>Help Bloom dodge the obstacles and collect magical stars!</p>
+          <button id="start-button">LET'S GO ✨</button>
+          <small>Press SPACE / ↑ / tap to jump</small>
+        </div>
+      </div>
+      <div class="overlay hidden" id="end-screen">
+        <div class="birthday-panel">
+          <p class="eyebrow">A LITTLE MAGIC FOR YOU</p>
+          <h2>Happy Birthday! <span>🎂</span></h2>
+          <p class="birthday-message" id="birthday-message">
+            I hope this year will be better than the previous one , i wish u a year full of health and sucess
+           and i hope u'll always be surrounded by people who truly love you — Welcome to the 23th club  💖
+          </p>
+          <p class="signature">With love, Lydia ✨</p>
+          <button id="replay-button">PLAY AGAIN</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="instructions">
+      <span>SPACE / ↑ / TAP = JUMP</span>
+      <span>COLLECT ✦ STARS</span>
+      <span>AVOID THE CRYSTALS</span>
+    </footer>
+  </main>
+  <audio id="background-music" src="assets/winx-theme.mp3" loop preload="none"></audio>
+  <script src="game.js"></script>
+</body>
+</html>
